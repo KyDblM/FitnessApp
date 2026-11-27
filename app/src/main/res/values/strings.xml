@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">FitApp</string>
+
+    // Authorization screen
+    <string name="sign_in_label">Sign In</string>
+    <string name="sign_up_label">Sign Up</string>
+    <string name="sign_in_hint">Enter your email and password for authorization</string>
+    <string name="sign_up_hint">Enter your email and password to register</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="continue_button">Continue</string>
 </resources>

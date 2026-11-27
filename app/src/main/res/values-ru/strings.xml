@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">FitApp</string>
+
+    // Authorization screen
+    <string name="sign_in_label">Вход</string>
+    <string name="sign_up_label">Регистрация</string>
+    <string name="sign_in_hint">Введите вашу электронную почту и пароль для входа</string>
+    <string name="sign_up_hint">Введите вашу электронную почту и пароль, чтобы зарегистрироваться</string>
+    <string name="email_hint">Электронная почта</string>
+    <string name="password_hint">Пароль</string>
+    <string name="continue_button">Продолжить</string>
+</resources>
