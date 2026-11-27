@@ -3,6 +3,8 @@ package com.example.fitapp.presentation
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.fitapp.domain.entities.Exercise
+import com.example.fitapp.domain.usecases.CheckIsEmailVerifiedUseCase
+import com.example.fitapp.domain.usecases.CheckIsUserExistUseCase
 import com.example.fitapp.domain.usecases.GetAllExercisesUseCase
 import com.example.fitapp.domain.usecases.EmailSignInUseCase
 import com.example.fitapp.domain.usecases.EmailSignUpUseCase
@@ -17,7 +19,9 @@ import javax.inject.Inject
 class ViewModel @Inject constructor(
     private val getAllExercisesUseCase: GetAllExercisesUseCase,
     private val emailSignInUseCase: EmailSignInUseCase,
-    private val emailSignUpUseCase: EmailSignUpUseCase
+    private val emailSignUpUseCase: EmailSignUpUseCase,
+    private val checkIsUserExistUseCase: CheckIsUserExistUseCase,
+    private val checkIsEmailVerifiedUseCase: CheckIsEmailVerifiedUseCase
 ): ViewModel() {
     private val _exercises = MutableStateFlow<List<Exercise>>(emptyList())
     val exercises: StateFlow<List<Exercise>> = _exercises.asStateFlow()
@@ -50,5 +54,33 @@ class ViewModel @Inject constructor(
                 e.printStackTrace()
             }
         }
+    }
+
+    fun isUserExistUseCase(): Boolean {
+        var result = false
+
+        viewModelScope.launch {
+            try {
+                result = checkIsUserExistUseCase.execute()
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
+
+        return result
+    }
+
+    fun isEmailVerified(): Boolean {
+        var result = false
+
+        viewModelScope.launch {
+            try {
+                result = checkIsEmailVerifiedUseCase.execute()
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
+
+        return result
     }
 }
