@@ -11,9 +11,4 @@ class UserRepositoryImpl @Inject constructor(
     override suspend fun isUserExist(): Boolean {
         return database.auth.currentUserOrNull() != null
     }
-
-    override suspend fun isEmailVerified(): Boolean {
-        val user = database.auth.currentUserOrNull()
-        return user?.emailConfirmedAt != null
-    }
 }

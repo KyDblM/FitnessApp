@@ -9,4 +9,10 @@
     <string name="email_hint">Электронная почта</string>
     <string name="password_hint">Пароль</string>
     <string name="continue_button">Продолжить</string>
+
+    // Email verification screen
+    <string name="check_email_label">Проверьте почту</string>
+    <string name="email_verification_hint">Мы отправили ссылку для подтверждения на </string>
+    <string name="resend_first_part">Отправить повторно</string>
+    <string name="resend_second_part">через</string>
 </resources>

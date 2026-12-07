@@ -9,4 +9,10 @@
     <string name="email_hint">Email</string>
     <string name="password_hint">Password</string>
     <string name="continue_button">Continue</string>
+
+    // Email verification screen
+    <string name="check_email_label">Check Email</string>
+    <string name="email_verification_hint">We have sent a confirmation link to</string>
+    <string name="resend_first_part">Resend link</string>
+    <string name="resend_second_part">in</string>
 </resources>
